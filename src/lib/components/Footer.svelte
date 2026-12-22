@@ -13,9 +13,10 @@
 
     <div class="footer-text">
       <p>Dirección científica: Antonietta Molinaro, Università eCampus</p>
-      <p>
-        Desarrollo digital: Álvaro Cuéllar · Universitat Autònoma de Barcelona ·
-        <a href="https://alvarocuellar.com" target="_blank" rel="noopener noreferrer">
+      <p itemscope itemtype="https://schema.org/Person" itemid="https://www.alvarocuellar.com/#person">
+        <link itemprop="sameAs" href="https://www.wikidata.org/entity/Q142875818" />
+        Desarrollo digital: <span itemprop="name">Álvaro Cuéllar</span> · Universitat Autònoma de Barcelona ·
+        <a itemprop="url" href="https://www.alvarocuellar.com/" target="_blank" rel="noopener noreferrer">
           alvarocuellar.com
         </a>
       </p>
